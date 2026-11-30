@@ -13,6 +13,7 @@
   <name xml:lang="ar">خريطة الشارع المفتوحة داخلية لكيدي</name>
   <name xml:lang="ca">Mapes d'interiors OSM del KDE</name>
   <name xml:lang="ca-valencia">Mapes d'interiors OSM de KDE</name>
+  <name xml:lang="cs">Mapa interiéru KDE OSM</name>
   <name xml:lang="en-GB">KDE OSM Indoor Map</name>
   <name xml:lang="eo">KDE OSM Indoor Map</name>
   <name xml:lang="es">Planos de interiores de OSM para KDE</name>
@@ -45,6 +46,7 @@
   <summary xml:lang="ar">تطبيق عرض الخرائط الداخلية لمشروع خريطة الشارع المفتوح</summary>
   <summary xml:lang="ca">Aplicació de demostració de mapes OSM d'interiors</summary>
   <summary xml:lang="ca-valencia">Aplicació de demostració de mapes OSM d'interiors</summary>
+  <summary xml:lang="cs">Ukázková aplikace pro mapy interiéru OSM</summary>
   <summary xml:lang="en-GB">OSM indoor map demo application</summary>
   <summary xml:lang="eo">OSM endoma mapo demo-aplikaĵo</summary>
   <summary xml:lang="es">Aplicación de demostración de planos de interiores de OSM</summary>
@@ -78,6 +80,7 @@
     <p xml:lang="ar">تطبيق تجريبي لمكون الخريطة الداخلية لخريطة الشارع المفتوح في كيدي.</p>
     <p xml:lang="ca">Aplicació de demostració per al component de mapes OSM d'interiors del KDE.</p>
     <p xml:lang="ca-valencia">Aplicació de demostració per al component de mapes OSM d'interiors de KDE.</p>
+    <p xml:lang="cs">Ukázková aplikace pro komponentu map interiéru OSM od KDE.</p>
     <p xml:lang="en-GB">Demo application for KDE's OSM indoor map component.</p>
     <p xml:lang="eo">Demonstraĵo por OSM endoma mapkomponanto de KDE.</p>
     <p xml:lang="es">Aplicación de demostración para el componente de planos de interiores de OSM para KDE.</p>
