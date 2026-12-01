@@ -8,7 +8,7 @@ msgstr ""
 "Project-Id-Version: kosmindoormap\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-08-26 00:45+0000\n"
-"PO-Revision-Date: 2026-11-30 01:09+0100\n"
+"PO-Revision-Date: 2026-11-30 11:35+0100\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
 "Language: cs\n"
@@ -16,7 +16,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
-"X-Generator: Poedit 3.10\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #: app/main.cpp:70
 #, kde-format
@@ -207,12 +207,12 @@ msgstr "Knihy"
 #: map-quick/localization_data.cpp:47
 msgctxt "OSM::amenity/shop"
 msgid "Boutique"
-msgstr ""
+msgstr "Butik"
 
 #: map-quick/localization_data.cpp:48
 msgctxt "OSM::leisure"
 msgid "Bowling Alley"
-msgstr ""
+msgstr "Bowlingová dráha"
 
 #: map-quick/localization_data.cpp:49
 msgctxt "OSM::amenity/shop"
@@ -267,7 +267,7 @@ msgstr "Dobíjecí stanice"
 #: map-quick/localization_data.cpp:59
 msgctxt "OSM::shop"
 msgid "Charity Shop"
-msgstr ""
+msgstr "Charitativní obchod"
 
 #: map-quick/localization_data.cpp:60
 msgctxt "OSM::shop"
@@ -327,7 +327,7 @@ msgstr "Počítač"
 #: map-quick/localization_data.cpp:72
 msgctxt "OSM::room"
 msgid "Computer Lab"
-msgstr ""
+msgstr "Počítačová učebna"
 
 #: map-quick/localization_data.cpp:73
 msgctxt "OSM::amenity/shop"
@@ -337,7 +337,7 @@ msgstr "Konfekce"
 #: map-quick/localization_data.cpp:74
 msgctxt "OSM::room"
 msgid "Conference Room"
-msgstr ""
+msgstr "Konferenční místnost"
 
 #: map-quick/localization_data.cpp:75
 msgctxt "OSM::amenity"
@@ -352,12 +352,12 @@ msgstr "Konzulát"
 #: map-quick/localization_data.cpp:77
 msgctxt "OSM::amenity/shop"
 msgid "Convenience Store"
-msgstr ""
+msgstr "Obchod s potravinami"
 
 #: map-quick/localization_data.cpp:78
 msgctxt "OSM::amenity/shop"
 msgid "Copy Shop"
-msgstr ""
+msgstr "Kopírovací centrum"
 
 #: map-quick/localization_data.cpp:79
 msgctxt "OSM::amenity/shop"
@@ -372,12 +372,12 @@ msgstr "Budova soudu"
 #: map-quick/localization_data.cpp:81 map-quick/localization_data.cpp:82
 msgctxt "OSM::amenity"
 msgid "Coworking Space"
-msgstr ""
+msgstr "Kancelářský sdílený prostor"
 
 #: map-quick/localization_data.cpp:83
 msgctxt "OSM::shop"
 msgid "Art and Craft Supplies"
-msgstr ""
+msgstr "Potřeby pro výtvarné a řemeslné práce"
 
 #: map-quick/localization_data.cpp:84
 msgctxt "OSM::shop"
@@ -442,12 +442,12 @@ msgstr "Ambasáda"
 #: map-quick/localization_data.cpp:97
 msgctxt "OSM::amenity"
 msgid "Events Venue"
-msgstr ""
+msgstr "Místo konání akcí"
 
 #: map-quick/localization_data.cpp:98
 msgctxt "OSM::amenity"
 msgid "Exhibition Hall"
-msgstr ""
+msgstr "Výstavní hala"
 
 #: map-quick/localization_data.cpp:99
 msgctxt "OSM::shop"
@@ -462,7 +462,7 @@ msgstr "Móda"
 #: map-quick/localization_data.cpp:101
 msgctxt "OSM::shop"
 msgid "Fashion Accessories"
-msgstr ""
+msgstr "Módní doplňky"
 
 #: map-quick/localization_data.cpp:102
 msgctxt "OSM::amenity/shop"
@@ -472,7 +472,7 @@ msgstr "Rychlé občerstvení"
 #: map-quick/localization_data.cpp:103
 msgctxt "OSM::amenity/shop"
 msgid "Ferry Terminal"
-msgstr ""
+msgstr "Trajektový terminál"
 
 #: map-quick/localization_data.cpp:104
 msgctxt "OSM::amenity"
@@ -487,7 +487,7 @@ msgstr "Fitness centrum"
 #: map-quick/localization_data.cpp:106
 msgctxt "OSM::leisure"
 msgid "Fitness Station"
-msgstr ""
+msgstr "Fitness centrum"
 
 #: map-quick/localization_data.cpp:107
 msgctxt "OSM::amenity/shop"
@@ -502,7 +502,7 @@ msgstr "Jídlo"
 #: map-quick/localization_data.cpp:109
 msgctxt "OSM::amenity/shop"
 msgid "Food Court"
-msgstr ""
+msgstr "Stravovací zóna"
 
 #: map-quick/localization_data.cpp:110
 msgctxt "OSM::amenity/shop"
@@ -537,7 +537,7 @@ msgstr "Zahrada"
 #: map-quick/localization_data.cpp:116
 msgctxt "OSM::amenity/shop"
 msgid "Garden Center"
-msgstr ""
+msgstr "Zahradní centrum"
 
 #: map-quick/localization_data.cpp:117
 msgctxt "OSM::amenity/shop"
@@ -577,17 +577,17 @@ msgstr "Hardware"
 #: map-quick/localization_data.cpp:124
 msgctxt "OSM::shop"
 msgid "Health Food"
-msgstr ""
+msgstr "Zdravá výživa"
 
 #: map-quick/localization_data.cpp:125
 msgctxt "OSM::amenity/shop"
 msgid "Hearing Aids"
-msgstr ""
+msgstr "Sluchadla"
 
 #: map-quick/localization_data.cpp:126
 msgctxt "OSM::shop"
 msgid "Hi-fi"
-msgstr ""
+msgstr "Hi-fi"
 
 #: map-quick/localization_data.cpp:127
 msgctxt "OSM::amenity/shop"
@@ -647,7 +647,7 @@ msgstr "Kuchyně"
 #: map-quick/localization_data.cpp:138
 msgctxt "OSM::room"
 msgid "Laboratory"
-msgstr ""
+msgstr "Laboratoř"
 
 #: map-quick/localization_data.cpp:139
 msgctxt "OSM::amenity/shop"
@@ -668,7 +668,7 @@ msgstr "Knihovna"
 #: map-quick/localization_data.cpp:149
 msgctxt "OSM::amenity"
 msgid "Locker"
-msgstr ""
+msgstr "Zámek"
 
 #: map-quick/localization_data.cpp:145
 msgctxt "OSM::amenity/shop"
@@ -684,7 +684,7 @@ msgstr "Ztráty a nálezy"
 #: map-quick/localization_data.cpp:150
 msgctxt "OSM::amenity/shop"
 msgid "Mall"
-msgstr ""
+msgstr "Nákupní centrum"
 
 #: map-quick/localization_data.cpp:151
 msgctxt "OSM::amenity"
@@ -699,7 +699,7 @@ msgstr "Zdravotní potřeby"
 #: map-quick/localization_data.cpp:153
 msgctxt "OSM::room"
 msgid "Meeting Room"
-msgstr ""
+msgstr "Zasedací místnost"
 
 #: map-quick/localization_data.cpp:154
 msgctxt "OSM::historic"
@@ -714,7 +714,7 @@ msgstr "Mobilní telefon"
 #: map-quick/localization_data.cpp:156
 msgctxt "OSM::amenity/shop"
 msgid "Money Transfer"
-msgstr ""
+msgstr "Převod peněz"
 
 #: map-quick/localization_data.cpp:157
 msgctxt "OSM::historic"
@@ -754,7 +754,7 @@ msgstr "Hudební nástroje"
 #: map-quick/localization_data.cpp:164
 msgctxt "OSM::amenity/shop"
 msgid "Newsagent"
-msgstr ""
+msgstr "Bufet s novinami"
 
 #: map-quick/localization_data.cpp:165
 msgctxt "OSM::amenity"
@@ -779,12 +779,12 @@ msgstr "Optik"
 #: map-quick/localization_data.cpp:169
 msgctxt "OSM::healthcare"
 msgid "Optometrist"
-msgstr ""
+msgstr "Optometrista"
 
 #: map-quick/localization_data.cpp:170
 msgctxt "OSM::amenity/shop"
 msgid "Outdoor"
-msgstr ""
+msgstr "Outdoor"
 
 #: map-quick/localization_data.cpp:171
 msgctxt "OSM::amenity/shop"
@@ -863,7 +863,7 @@ msgstr "Pošta"
 #: map-quick/localization_data.cpp:186
 msgctxt "OSM::shop"
 msgid "Potery"
-msgstr ""
+msgstr "Keramika"
 
 #: map-quick/localization_data.cpp:187
 msgctxt "OSM::healthcare"
@@ -888,7 +888,7 @@ msgstr "Vlakové nádraží"
 #: map-quick/localization_data.cpp:191
 msgctxt "place to welcome guests, e.g. in a hotel"
 msgid "Reception"
-msgstr ""
+msgstr "Recepce"
 
 #: map-quick/localization_data.cpp:192
 msgctxt "OSM::amenity/shop"
@@ -918,22 +918,22 @@ msgstr "Škola"
 #: map-quick/localization_data.cpp:197
 msgctxt "OSM::amenity/shop"
 msgid "Kick Scooter Rental"
-msgstr ""
+msgstr "Půjčovna koloběžek"
 
 #: map-quick/localization_data.cpp:198
 msgctxt "OSM::amenity/shop"
 msgid "Seafood"
-msgstr ""
+msgstr "Mořské plody"
 
 #: map-quick/localization_data.cpp:199
 msgctxt "OSM::shop"
 msgid "Second Hand"
-msgstr ""
+msgstr "Second Hand"
 
 #: map-quick/localization_data.cpp:200
 msgctxt "OSM::room"
 msgid "Seminar Room"
-msgstr ""
+msgstr "Seminární místnost"
 
 #: map-quick/localization_data.cpp:201
 msgctxt "OSM::shop"
@@ -1023,7 +1023,7 @@ msgstr "Telekomunikace"
 #: map-quick/localization_data.cpp:218
 msgctxt "OSM::room"
 msgid "Terrace"
-msgstr ""
+msgstr "Terasa"
 
 #: map-quick/localization_data.cpp:219
 msgctxt "OSM::amenity/shop"
@@ -1078,7 +1078,7 @@ msgstr "Smíšený obchod"
 #: map-quick/localization_data.cpp:232
 msgctxt "OSM::amenity"
 msgid "Vending Machine"
-msgstr ""
+msgstr "Prodejní automat"
 
 #: map-quick/localization_data.cpp:233
 msgctxt "OSM::amenity"
@@ -1099,7 +1099,7 @@ msgstr "Výhled"
 #: map-quick/localization_data.cpp:238
 msgctxt "OSM::amenity/shop"
 msgid "Waiting Area"
-msgstr ""
+msgstr "Čekárna"
 
 #: map-quick/localization_data.cpp:239
 msgctxt "OSM::amenity"
@@ -1134,22 +1134,22 @@ msgstr "Africký"
 #: map-quick/localization_data.cpp:250
 msgctxt "OSM::cuisine"
 msgid "American"
-msgstr "Americká"
+msgstr "Americký"
 
 #: map-quick/localization_data.cpp:251
 msgctxt "OSM::cuisine"
 msgid "Arab"
-msgstr "Arabská"
+msgstr "Arabský"
 
 #: map-quick/localization_data.cpp:252
 msgctxt "OSM::cuisine"
 msgid "Argentinian"
-msgstr "Argentinská"
+msgstr "Argentinský"
 
 #: map-quick/localization_data.cpp:253
 msgctxt "OSM::cuisine"
 msgid "Asian"
-msgstr "Asijská"
+msgstr "Asijský"
 
 #: map-quick/localization_data.cpp:254
 msgctxt "OSM::cuisine"
@@ -1159,18 +1159,18 @@ msgstr "Rakouská"
 #: map-quick/localization_data.cpp:255
 msgctxt "OSM::cuisine"
 msgid "Bagel"
-msgstr ""
+msgstr "Bagel"
 
 #: map-quick/localization_data.cpp:256
 msgctxt "OSM::cuisine"
 msgid "Balkan"
-msgstr "Balkan"
+msgstr "Balkánský"
 
 #: map-quick/localization_data.cpp:257 map-quick/localization_data.cpp:258
 #: map-quick/localization_data.cpp:260
 msgctxt "OSM::cuisine"
 msgid "Barbecue"
-msgstr ""
+msgstr "Barbecue"
 
 #: map-quick/localization_data.cpp:259
 msgctxt "OSM::cuisine"
@@ -1180,17 +1180,17 @@ msgstr "Bavorský"
 #: map-quick/localization_data.cpp:261
 msgctxt "OSM::cuisine"
 msgid "Beef Bowl"
-msgstr ""
+msgstr "Hovězí mísa"
 
 #: map-quick/localization_data.cpp:262
 msgctxt "OSM::cuisine"
 msgid "Bolivian"
-msgstr ""
+msgstr "Bolivijský"
 
 #: map-quick/localization_data.cpp:263
 msgctxt "OSM::cuisine"
 msgid "Brazilian"
-msgstr "Brazilská"
+msgstr "Brazilský"
 
 #: map-quick/localization_data.cpp:264
 msgctxt "OSM::cuisine"
@@ -1200,22 +1200,22 @@ msgstr "Snídaně"
 #: map-quick/localization_data.cpp:265
 msgctxt "OSM::cuisine"
 msgid "British"
-msgstr ""
+msgstr "Britský"
 
 #: map-quick/localization_data.cpp:266
 msgctxt "OSM::cuisine"
 msgid "Brunch"
-msgstr ""
+msgstr "Brunch"
 
 #: map-quick/localization_data.cpp:267
 msgctxt "OSM::cuisine"
 msgid "Bubble Tea"
-msgstr ""
+msgstr "Bubble Tea"
 
 #: map-quick/localization_data.cpp:268
 msgctxt "OSM::cuisine"
 msgid "Buffet"
-msgstr ""
+msgstr "Bufet"
 
 #: map-quick/localization_data.cpp:269
 msgctxt "OSM::cuisine"
@@ -1230,7 +1230,7 @@ msgstr "Dort"
 #: map-quick/localization_data.cpp:271
 msgctxt "OSM::cuisine"
 msgid "Caribbean"
-msgstr "Karibik"
+msgstr "Karibský"
 
 #: map-quick/localization_data.cpp:272
 msgctxt "OSM::cuisine"
@@ -1240,7 +1240,7 @@ msgstr "Kuře"
 #: map-quick/localization_data.cpp:273
 msgctxt "OSM::cuisine"
 msgid "Chinese"
-msgstr "Čínština"
+msgstr "Čínský"
 
 #: map-quick/localization_data.cpp:274
 msgctxt "OSM::cuisine"
@@ -1250,7 +1250,7 @@ msgstr "Káva"
 #: map-quick/localization_data.cpp:275
 msgctxt "OSM::cuisine"
 msgid "Coffee Shop"
-msgstr ""
+msgstr "Kavárna"
 
 #: map-quick/localization_data.cpp:276
 msgctxt "OSM::cuisine"
@@ -1305,7 +1305,7 @@ msgstr "Rychlé občerstvení"
 #: map-quick/localization_data.cpp:287
 msgctxt "OSM::cuisine"
 msgid "Filipino"
-msgstr "Filipínština"
+msgstr "Filipínský"
 
 #: map-quick/localization_data.cpp:288
 msgctxt "OSM::cuisine"
@@ -1315,7 +1315,7 @@ msgstr "Ryba"
 #: map-quick/localization_data.cpp:289
 msgctxt "OSM::cuisine"
 msgid "Fish & Chips"
-msgstr ""
+msgstr "Ryba s hranolky"
 
 #: map-quick/localization_data.cpp:290
 msgctxt "OSM::cuisine"
@@ -1330,7 +1330,7 @@ msgstr "Hranolky"
 #: map-quick/localization_data.cpp:292
 msgctxt "OSM::cuisine"
 msgid "Georigan"
-msgstr ""
+msgstr "Gruzínský"
 
 #: map-quick/localization_data.cpp:293
 msgctxt "OSM::cuisine"
@@ -1350,7 +1350,7 @@ msgstr "Gril"
 #: map-quick/localization_data.cpp:296
 msgctxt "OSM::cuisine"
 msgid "Gyros"
-msgstr ""
+msgstr "Gyros"
 
 #: map-quick/localization_data.cpp:297
 msgctxt "OSM::cuisine"
@@ -1390,7 +1390,7 @@ msgstr "Irský"
 #: map-quick/localization_data.cpp:305
 msgctxt "OSM::cuisine"
 msgid "Italian"
-msgstr "Italština"
+msgstr "Italský"
 
 #: map-quick/localization_data.cpp:306 map-quick/localization_data.cpp:327
 msgctxt "OSM::cuisine"
@@ -1400,7 +1400,7 @@ msgstr "Pizza"
 #: map-quick/localization_data.cpp:307
 msgctxt "OSM::cuisine"
 msgid "Japanese"
-msgstr "Japonština"
+msgstr "Japonský"
 
 #: map-quick/localization_data.cpp:308
 msgctxt "OSM::cuisine"
@@ -1415,12 +1415,12 @@ msgstr "Kebab"
 #: map-quick/localization_data.cpp:310
 msgctxt "OSM::cuisine"
 msgid "Korean"
-msgstr "Korejština"
+msgstr "Korejský"
 
 #: map-quick/localization_data.cpp:311
 msgctxt "OSM::cuisine"
 msgid "Lebanese"
-msgstr "Libanonská"
+msgstr "Libanonský"
 
 #: map-quick/localization_data.cpp:312
 msgctxt "OSM::cuisine"
@@ -1430,7 +1430,7 @@ msgstr "Místní"
 #: map-quick/localization_data.cpp:313
 msgctxt "OSM::cuisine"
 msgid "Malaysian"
-msgstr ""
+msgstr "Malajský"
 
 #: map-quick/localization_data.cpp:314
 msgctxt "OSM::cuisine"
@@ -1440,7 +1440,7 @@ msgstr "Maso"
 #: map-quick/localization_data.cpp:315
 msgctxt "OSM::cuisine"
 msgid "Mediterranean"
-msgstr "Středomořská"
+msgstr "Středomořský"
 
 #: map-quick/localization_data.cpp:316
 msgctxt "OSM::cuisine"
@@ -1465,7 +1465,7 @@ msgstr "Nudle"
 #: map-quick/localization_data.cpp:321
 msgctxt "OSM::cuisine"
 msgid "Pakistani"
-msgstr "Pákistánská"
+msgstr "Pákistánský"
 
 #: map-quick/localization_data.cpp:322
 msgctxt "OSM::cuisine"
@@ -1510,7 +1510,7 @@ msgstr "Portugalský"
 #: map-quick/localization_data.cpp:331
 msgctxt "OSM::cuisine"
 msgid "Pretzel"
-msgstr ""
+msgstr "Preclík"
 
 #: map-quick/localization_data.cpp:332
 msgctxt "OSM::cuisine"
@@ -1545,7 +1545,7 @@ msgstr "Klobása"
 #: map-quick/localization_data.cpp:338
 msgctxt "OSM::cuisine"
 msgid "Seafood"
-msgstr ""
+msgstr "Mořské plody"
 
 #: map-quick/localization_data.cpp:339
 msgctxt "OSM::cuisine"
@@ -1607,7 +1607,7 @@ msgstr "Čajovna"
 #: map-quick/localization_data.cpp:351
 msgctxt "OSM::cuisine"
 msgid "Tex-Mex"
-msgstr ""
+msgstr "Tex-Mex"
 
 #: map-quick/localization_data.cpp:352
 msgctxt "OSM::cuisine"
@@ -1622,7 +1622,7 @@ msgstr "Turecký"
 #: map-quick/localization_data.cpp:354
 msgctxt "OSM::cuisine"
 msgid "Vegetarian"
-msgstr "Vegetariánská"
+msgstr "Vegetariánský"
 
 #: map-quick/localization_data.cpp:355
 msgctxt "OSM::cuisine"
@@ -1632,7 +1632,7 @@ msgstr "Vietnamský"
 #: map-quick/localization_data.cpp:356
 msgctxt "OSM::cuisine"
 msgid "Waffles"
-msgstr ""
+msgstr "Vafle"
 
 #: map-quick/localization_data.cpp:357
 msgctxt "OSM::cuisine"
@@ -1652,7 +1652,7 @@ msgstr "muž"
 #: map-quick/localization_data.cpp:365
 msgctxt "OSM::gender_segregation"
 msgid "unisex"
-msgstr ""
+msgstr "unisex"
 
 #: map-quick/osmelementinformationmodel.cpp:27
 #, kde-format
@@ -1708,7 +1708,7 @@ msgstr "Operátor"
 #: map-quick/osmelementinformationmodel.cpp:594
 #, kde-format
 msgid "Formerly"
-msgstr ""
+msgstr "Bývalý"
 
 #: map-quick/osmelementinformationmodel.cpp:595
 #, kde-format
@@ -1733,7 +1733,7 @@ msgstr "Jídelníček"
 #: map-quick/osmelementinformationmodel.cpp:599
 #, kde-format
 msgid "Takeaway"
-msgstr ""
+msgstr "Takeaway"
 
 #: map-quick/osmelementinformationmodel.cpp:600
 #, kde-format
@@ -1769,27 +1769,27 @@ msgstr "Kapacita"
 #: map-quick/osmelementinformationmodel.cpp:607
 #, kde-format
 msgid "Disabled parking spaces"
-msgstr ""
+msgstr "Parkovací místa pro zdravotně postižené"
 
 #: map-quick/osmelementinformationmodel.cpp:608
 #, kde-format
 msgid "Women parking spaces"
-msgstr ""
+msgstr "Parkovací místa pro ženy"
 
 #: map-quick/osmelementinformationmodel.cpp:609
 #, kde-format
 msgid "Parent parking spaces"
-msgstr ""
+msgstr "Parkovací místa pro rodiče"
 
 #: map-quick/osmelementinformationmodel.cpp:610
 #, kde-format
 msgid "Parking spaces for charging"
-msgstr ""
+msgstr "Parkovací místa pro dobíjení"
 
 #: map-quick/osmelementinformationmodel.cpp:611
 #, kde-format
 msgid "Maximum stay"
-msgstr ""
+msgstr "Maximální délka pobytu"
 
 #: map-quick/osmelementinformationmodel.cpp:612
 #, kde-format
@@ -1844,7 +1844,7 @@ msgstr "Kreditní karty"
 #: map-quick/osmelementinformationmodel.cpp:623
 #, kde-format
 msgid "Stored value cards"
-msgstr ""
+msgstr "Předplacené karty"
 
 #: map-quick/osmelementinformationmodel.cpp:624
 #, kde-format
@@ -1854,22 +1854,22 @@ msgstr "Přístupné na vozíčku"
 #: map-quick/osmelementinformationmodel.cpp:625
 #, kde-format
 msgid "Wheelchair lift"
-msgstr ""
+msgstr "Výtah pro vozíčkáře"
 
 #: map-quick/osmelementinformationmodel.cpp:626
 #, kde-format
 msgid "Central key"
-msgstr ""
+msgstr "Centrální klíč"
 
 #: map-quick/osmelementinformationmodel.cpp:627
 #, kde-format
 msgid "Speech output"
-msgstr ""
+msgstr "Hlasový výstup"
 
 #: map-quick/osmelementinformationmodel.cpp:628
 #, kde-format
 msgid "Tactile writing"
-msgstr ""
+msgstr "Hmatové psaní"
 
 #: map-quick/osmelementinformationmodel.cpp:630
 #, kde-format
@@ -1926,13 +1926,13 @@ msgstr "ano"
 #, kde-format
 msgctxt "payment option"
 msgid "coins only"
-msgstr ""
+msgstr "pouze mince"
 
 #: map-quick/osmelementinformationmodel.cpp:933
 #, kde-format
 msgctxt "payment option"
 msgid "notes only"
-msgstr ""
+msgstr "pouze poznámky"
 
 #: map-quick/osmelementinformationmodel.cpp:935
 #: map-quick/osmelementinformationmodel.cpp:986
@@ -1959,17 +1959,17 @@ msgstr "košer"
 #: map-quick/osmelementinformationmodel_data.cpp:22
 msgctxt "OSM::diet_type"
 msgid "lactose free"
-msgstr ""
+msgstr "bez laktózy"
 
 #: map-quick/osmelementinformationmodel_data.cpp:23
 msgctxt "OSM::diet_type"
 msgid "vegan"
-msgstr ""
+msgstr "veganský"
 
 #: map-quick/osmelementinformationmodel_data.cpp:24
 msgctxt "OSM::diet_type"
 msgid "vegetarian"
-msgstr "vegetariánské"
+msgstr "vegetariánský"
 
 #: map-quick/osmelementinformationmodel_data.cpp:52
 msgctxt "OSM::payment_method"
@@ -2050,7 +2050,7 @@ msgstr "ano"
 #: map-quick/osmelementinformationmodel_data.cpp:80
 msgctxt "OSM::charging_station_socket"
 msgid "Chademo"
-msgstr ""
+msgstr "Chademo"
 
 #: map-quick/osmelementinformationmodel_data.cpp:81
 msgctxt "OSM::charging_station_socket"
@@ -2080,12 +2080,12 @@ msgstr "Typ 2"
 #: map-quick/osmelementinformationmodel_data.cpp:86
 msgctxt "OSM::charging_station_socket"
 msgid "Type 2 cable"
-msgstr ""
+msgstr "Kabel typu 2"
 
 #: map-quick/osmelementinformationmodel_data.cpp:87
 msgctxt "OSM::charging_station_socket"
 msgid "Type 2 CCS"
-msgstr ""
+msgstr "Typ 2 CCS"
 
 #: map-quick/osmelementinformationmodel_data.cpp:88
 msgctxt "OSM::charging_station_socket"
@@ -2100,7 +2100,7 @@ msgstr "aplikace"
 #: map-quick/osmelementinformationmodel_data.cpp:98
 msgctxt "OSM::charging_station_authentication"
 msgid "membership card"
-msgstr ""
+msgstr "členská karta"
 
 #: map-quick/osmelementinformationmodel_data.cpp:99
 msgctxt "OSM::charging_station_authentication"
@@ -2125,12 +2125,12 @@ msgstr "SMS"
 #: map-quick/osmelementinformationmodel_data.cpp:109
 msgctxt "OSM::bicycle_parking"
 msgid "anchors"
-msgstr ""
+msgstr "kotvy"
 
 #: map-quick/osmelementinformationmodel_data.cpp:110
 msgctxt "OSM::bicycle_parking"
 msgid "bollard"
-msgstr ""
+msgstr "sloupek"
 
 #: map-quick/osmelementinformationmodel_data.cpp:111
 msgctxt "OSM::bicycle_parking"
@@ -2140,17 +2140,17 @@ msgstr "budova"
 #: map-quick/osmelementinformationmodel_data.cpp:112
 msgctxt "OSM::bicycle_parking"
 msgid "ground slots"
-msgstr ""
+msgstr "drážky v podlaze"
 
 #: map-quick/osmelementinformationmodel_data.cpp:113
 msgctxt "OSM::bicycle_parking"
 msgid "lockers"
-msgstr ""
+msgstr "skříňky"
 
 #: map-quick/osmelementinformationmodel_data.cpp:114
 msgctxt "OSM::bicycle_parking"
 msgid "racks"
-msgstr ""
+msgstr "regály"
 
 #: map-quick/osmelementinformationmodel_data.cpp:115
 msgctxt "OSM::bicycle_parking"
@@ -2165,12 +2165,12 @@ msgstr "stojany"
 #: map-quick/osmelementinformationmodel_data.cpp:117
 msgctxt "OSM::bicycle_parking"
 msgid "wall loops"
-msgstr ""
+msgstr "nástěnné smyčky"
 
 #: map-quick/osmelementinformationmodel_data.cpp:118
 msgctxt "OSM::bicycle_parking"
 msgid "wide stands"
-msgstr ""
+msgstr "široké stojany"
 
 #: map-quick/osmelementinformationmodel_data.cpp:125
 #, kde-format
@@ -2225,12 +2225,12 @@ msgstr "braillovo"
 #: map-quick/osmelementinformationmodel_data.cpp:138
 msgctxt "tactile writing"
 msgid "embossed printed letters"
-msgstr ""
+msgstr "reliéfně tištěná písmena"
 
 #: map-quick/osmelementinformationmodel_data.cpp:139
 msgctxt "tactile writing"
 msgid "engraved printed letters"
-msgstr ""
+msgstr "vyryté tištěná písmena"
 
 #: map-quick/platformutil.cpp:15
 #, kde-format
@@ -2242,7 +2242,7 @@ msgstr "Železniční trať"
 #, kde-format
 msgctxt "mode of transport"
 msgid "Light Rail"
-msgstr ""
+msgstr "Tramvaj"
 
 #: map-quick/platformutil.cpp:17
 #, kde-format
@@ -2271,7 +2271,7 @@ msgstr "Autobus"
 #: map-quick/roommodel.cpp:129
 #, kde-format
 msgid "Ground floor"
-msgstr ""
+msgstr "Přízemí"
 
 #: map-quick/roommodel.cpp:131
 #, kde-format
