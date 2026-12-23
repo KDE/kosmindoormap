@@ -44,6 +44,7 @@ if (NOT USE_KPUBLICTRANSPORT AND NOT BUILD_STANDALONE_APP)
     set(KPublicTransport_DEPENDENCY_TYPE RECOMMENDED)
 endif()
 
+set(HAVE_RECAST FALSE)
 if (NOT BUILD_TOOLS_ONLY)
     find_package(Qt6 ${QT_MIN_VERSION} REQUIRED COMPONENTS Gui Quick)
 
@@ -66,6 +67,9 @@ if (NOT BUILD_TOOLS_ONLY)
 
     find_package(recastnavigation)
     set_package_properties(recastnavigation PROPERTIES TYPE RECOMMENDED PURPOSE "Navigation engine." URL "https://recastnav.com/")
+    if (TARGET RecastNavigation::Recast AND TARGET RecastNavigation::Detour)
+        set(HAVE_RECAST TRUE)
+    endif()
 endif()
 
 if (BUILD_TESTING)
